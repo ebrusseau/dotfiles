@@ -71,7 +71,7 @@ machine:
           casks:
             1password: true
             1password-cli: true
-            bartender: true
+            appzapper: true
             betterzip: true
             docker-desktop: true
             flycut: true
